@@ -43,4 +43,38 @@ List of commands we
 - Spin *
 - 45 degree*
 
-*If we have time*
+*If we have time
+
+5. The portal should include a dashboard that reflects the various data (e.g. sensor and actuator) from the robotic car.
+
+Data shown in Portal Admin Panel (For debug purposes, not for user)
+Information Received such as
+- Sensor data such as Ultrasonic/infrared sensor 
+- Wheel rotations?
+- Speed
+- Connected/disconnected
+- Time taken to complete the challenge/activities
+- History of commands
+
+Data shown in Portal Panel (For user)
+- Interface to show the activity/challenge screen (drag drop the commands?/type in the command?/buttons to press the commands)
+- Time taken to complete the challenge/activities
+- History of commands or previous challenges/activities
+
+What does the Portal need?
+- Login page*
+- Dashboard
+- Interface for user to design program (buttons to press the commands)
+- Interface for user to control robot LIVE (ooo)
+- Database (for user login, command history)*
+- Information about commands user can input (a help manual, e.g type /up to move forward)
+
+Security Features such as *
+- Superadmin account? (Access control)
+- Protect from SQL injection?
+- Account lockout after several attempts?
+- Enables 2FA authentication
+
+* if we have time
+
+
