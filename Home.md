@@ -2,7 +2,7 @@ Welcome to the ICT2101-2201-Team-Project wiki!
 
 INTRODUCTION
 
-The aim of the project is to provide a robotic toy for educational purposes. Primary/secondary school students will be interacting with the robotic car to gain better understanding of logical programming. Our project is expected to provide an interactive and visual way for students to see the status and feedback of the robotic car through some web interface, students would also be able to send command to the robotic car through the web interface.
+The aim of the project is to provide a robotic toy for educational purposes. Primary school students will be interacting with the robotic car to gain better understanding of logical programming. Our project is expected to provide an interactive and visual way for students to see the status and feedback of the robotic car through some web interface and students would also be able to send command to the robotic car through the web interface.
 
 1. Who is our target audiences?
 We decided that our target audiences will be kids, specifically kids from age 7-12 (Primary school range). This means that our challenges/activities should not be too hard, but should be double for a primary school level child.
@@ -70,9 +70,9 @@ What does the Portal need?
 - Information about commands user can input (a help manual, e.g type /up to move forward)
 
 Security Features such as *
-- Superadmin account? (Access control)
+- Superadmin account (Access control)
 - Protect from SQL injection?
-- Account lockout after several attempts?
+- Account lockout after several attempts
 - Enables 2FA authentication
 
 * if we have time
