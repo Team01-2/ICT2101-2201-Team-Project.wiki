@@ -1,6 +1,6 @@
 Welcome to the ICT2101-2201-Team-Project wiki!
 
-![test](https://files.explosm.net/comics/Dave/flower2.png?t=9DE0AE)
+
 
 INTRODUCTION
 
