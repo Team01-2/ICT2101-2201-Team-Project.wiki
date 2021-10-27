@@ -1,5 +1,7 @@
 Welcome to the ICT2101-2201-Team-Project wiki!
 
+![test](https://files.explosm.net/comics/Dave/flower2.png?t=9DE0AE)
+
 INTRODUCTION
 
 The aim of the project is to provide a robotic toy for educational purposes. Primary school students will be interacting with the robotic car to gain better understanding of logical programming. Our project is expected to provide an interactive and visual way for students to see the status and feedback of the robotic car through some web interface and students would also be able to send command to the robotic car through the web interface.
