@@ -1,6 +1,6 @@
 Welcome to the ICT2101-2201-Team-Project wiki!
 
-
+![test image](https://en.wikipedia.org/wiki/Pusheen#/media/File:Pusheen_the_Cat.png)
 
 INTRODUCTION
 
