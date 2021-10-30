@@ -1,6 +1,4 @@
-![maze](https://imgur.com/gallery/VnkGH4V) Welcome to the ICT2101-2201-Team-Project wiki!
-
-![test image](https://upload.wikimedia.org/wikipedia/en/f/fd/Pusheen_the_Cat.png)
+Welcome to the ICT2101-2201-Team-Project wiki!
 
 INTRODUCTION
 
@@ -14,12 +12,15 @@ https://microbit.org/get-started/first-steps/introduction/
 
 2. Our Idea to let users play with the robotic cars with the Portal
 
-- Auto generated mazes for user to find their way out
-- Go from Point A to Point B
+- Auto generated mazes for player to find their way out using a grid format (12 x 4)
+- Squares that are red in color will be not be accessible by the car, while squares in white can
+- Player will set up the play arena with the red squares accordingly in IRL
+- Player goals will be finding a way to let car travel from Point A to Point B (the end point)
 
-![maze image](https://imgur.com/a/VnkGH4V)
+For now, we have decided to go with the basic idea of going from Point A to Point B. When we have the basic code down, we can configure the mazes to be customizable by the user.
 
-For now, we have decided to go with the basic idea of going from Point A to Point B. When we have the basic code down, we can choose from the lists of ideas to improve and make our program more fun and challenging for the user.
+<img src="https://github.com/Team01-2/ICT2101-2201-Team-Project/blob/main/wiki_images/2201Maze.jpg" width="500" height="250">
+
 
 3. A web-based portal in a language of our choosing.
 Since the Car has MSP432, we will be coding the Car in C.
@@ -35,14 +36,9 @@ for the web portal.
 List of commands we
 - Forward
 - Backward
-- Left
-- Right
-- Stop
-- Go (Start)
-- Spin *
-- 45 degree*
-
-*If we have time
+- Spin Left
+- Spin Right
+- Loop for 'x' number of times
 
 5. The portal should include a dashboard that reflects the various data (e.g. sensor and actuator) from the robotic car.
 
@@ -61,11 +57,9 @@ Data shown in Portal Panel (For user)
 - History of commands or previous challenges/activities
 
 What does the Portal need?
-- Login page*
 - Dashboard
 - Interface for user to design program (buttons to press the commands)
 - Interface for user to control robot LIVE (ooo)
-- Database (for user login, command history)*
 - Information about commands user can input (a help manual, e.g type /up to move forward)
 
 Security Features such as *
@@ -77,3 +71,15 @@ Security Features such as *
 * if we have time
 
 
+***
+Our Project Management
+
+Our current M1 calculations 
+
+<img src="https://github.com/Team01-2/ICT2101-2201-Team-Project/blob/main/wiki_images/UseCases.png" width="700" height="450">
+<img src="https://github.com/Team01-2/ICT2101-2201-Team-Project/blob/main/wiki_images/UAW.png" width="500" height="250">
+<img src="https://github.com/Team01-2/ICT2101-2201-Team-Project/blob/main/wiki_images/TCF.png" width="500" height="250">
+<img src="https://github.com/Team01-2/ICT2101-2201-Team-Project/blob/main/wiki_images/ECF.png" width="500" height="250">
+<img src="https://github.com/Team01-2/ICT2101-2201-Team-Project/blob/main/wiki_images/TotalCal.png" width="500" height="250">
+
+This will be updated in M2
