@@ -1,4 +1,4 @@
-![maze](https://imgur.com/a/VnkGH4V) Welcome to the ICT2101-2201-Team-Project wiki!
+![maze](https://imgur.com/gallery/VnkGH4V) Welcome to the ICT2101-2201-Team-Project wiki!
 
 ![test image](https://upload.wikimedia.org/wikipedia/en/f/fd/Pusheen_the_Cat.png)
 
