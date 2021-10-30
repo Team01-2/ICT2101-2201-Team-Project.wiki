@@ -12,15 +12,12 @@ We decided that our target audiences will be kids, specifically kids from age 7-
 There are similar programs such as bbc:microbits aimed at primary school kids.
 https://microbit.org/get-started/first-steps/introduction/
 
-2. Ideas/Ways to let users play with the robotic cars with the Portal
+2. Our Idea to let users play with the robotic cars with the Portal
 
 - Auto generated mazes for user to find their way out
-- Obstacles for users to avoid
-- Connecting dots (like one touch connect dot game/number chain)
-- Set timer required to complete challenge
 - Go from Point A to Point B
-- Imitate traffic flow 
-- Instructions popping up on the screen and they have to follow
+
+![maze image](https://imgur.com/a/VnkGH4V)
 
 For now, we have decided to go with the basic idea of going from Point A to Point B. When we have the basic code down, we can choose from the lists of ideas to improve and make our program more fun and challenging for the user.
 
