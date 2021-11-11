@@ -76,10 +76,10 @@ Our Project Management
 
 Our current M1 calculations 
 
-<img src="https://github.com/Team01-2/ICT2101-2201-Team-Project/blob/main/wiki_images/UseCases.png" width="700" height="450">
-<img src="https://github.com/Team01-2/ICT2101-2201-Team-Project/blob/main/wiki_images/UAW.png" width="500" height="250">
-<img src="https://github.com/Team01-2/ICT2101-2201-Team-Project/blob/main/wiki_images/TCF.png" width="500" height="250">
-<img src="https://github.com/Team01-2/ICT2101-2201-Team-Project/blob/main/wiki_images/ECF.png" width="500" height="250">
-<img src="https://github.com/Team01-2/ICT2101-2201-Team-Project/blob/main/wiki_images/TotalCal.png" width="500" height="250">
+<img src="https://github.com/Team01-2/ICT2101-2201-Team-Project/blob/main/wiki_images/Updated_UseCases.png" width="700" height="450">
+<img src="https://github.com/Team01-2/ICT2101-2201-Team-Project/blob/main/wiki_images/Updated_UAW.png" width="500" height="250">
+<img src="https://github.com/Team01-2/ICT2101-2201-Team-Project/blob/main/wiki_images/Updated_TCF.png" width="500" height="250">
+<img src="https://github.com/Team01-2/ICT2101-2201-Team-Project/blob/main/wiki_images/Updated_ECF.png" width="500" height="250">
+<img src="https://github.com/Team01-2/ICT2101-2201-Team-Project/blob/main/wiki_images/Updated_TotalCal.png" width="500" height="250">
 
-This will be updated in M2
+Updated as per M2 submissions.
