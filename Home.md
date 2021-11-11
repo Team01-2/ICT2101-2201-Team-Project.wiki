@@ -7,7 +7,7 @@ The aim of the project is to provide a robotic toy for educational purposes. Pri
 1. Who is our target audiences?
 We decided that our target audiences will be kids, specifically kids from age 7-12 (Primary school range). This means that our challenges/activities should not be too hard, but should be double for a primary school level child.
 
-There are similar programs such as bbc:microbits aimed at primary school kids.
+There are similar programs such as microbits aimed at primary school kids.
 https://microbit.org/get-started/first-steps/introduction/
 
 2. Our Idea to let users play with the robotic cars with the Portal
@@ -64,7 +64,7 @@ What does the Portal need?
 
 Security Features such as *
 - Superadmin account (Access control)
-- Protect from SQL injection?
+- Protect from SQL injection
 - Account lockout after several attempts
 - Enables 2FA authentication
 
@@ -74,7 +74,7 @@ Security Features such as *
 ***
 Our Project Management
 
-Our current M1 calculations 
+Our current M2 calculations 
 
 <img src="https://github.com/Team01-2/ICT2101-2201-Team-Project/blob/main/wiki_images/Updated_UseCases.png" width="700" height="450">
 <img src="https://github.com/Team01-2/ICT2101-2201-Team-Project/blob/main/wiki_images/Updated_UAW.png" width="500" height="250">
